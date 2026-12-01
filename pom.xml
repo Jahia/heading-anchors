@@ -30,7 +30,7 @@
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter</artifactId>
       <!-- 5.x: the module is built in Java 11 for Jahia 8.2.1+, JUnit 6 requires Java 17 -->
-      <version>5.14.4</version>
+      <version>5.14.5</version>
       <scope>test</scope>
     </dependency>
     <dependency>
